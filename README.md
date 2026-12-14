@@ -117,6 +117,7 @@ Security and Research Notes
 - Model performance depends on the datasets and evaluation protocol. Do not interpret test results as proof of real-world election security or accuracy.
 Future Improvements
 Potential future work includes deployment hardening, stronger automated tests, secure biometric template handling, and evaluation with carefully governed datasets representative of the intended operating environment.
+
 Author
 Jangama Haresh/department of computer science and engineering/kalasalingam academy of research and education
 
